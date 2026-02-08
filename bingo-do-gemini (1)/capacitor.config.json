@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.bingogemini.app",
+  "appName": "Bingo do Gemini",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

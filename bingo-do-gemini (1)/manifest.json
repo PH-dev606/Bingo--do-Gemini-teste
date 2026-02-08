@@ -1,0 +1,18 @@
+
+{
+  "name": "Bingo do Gemini",
+  "short_name": "BingoIA",
+  "description": "O bingo interativo com o locutor Chico do Globo.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef4444",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3655/3655421.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
